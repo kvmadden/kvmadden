@@ -1,38 +1,33 @@
-# Proposed GitHub repository metadata
+# GitHub repository metadata
 
-For Kevin's approval. These proposals do not change repository settings or pins.
-Public visibility checked on November 1, 2026. Includes all eight public repositories, including this profile.
+Public repository descriptions, homepages, and pinned profile order aligned on December 5, 2026.
 
-| Repository | Proposed description | Proposed topics |
+| Repository | Description | Homepage |
 | --- | --- | --- |
-| [pii-redaction-gate](https://github.com/kvmadden/pii-redaction-gate) | Clinical text redaction with frozen synthetic evaluation, published misses and a fail-closed send gate | pii-redaction, clinical-informatics, privacy, evaluation, javascript |
-| [knowledge-mcp](https://github.com/kvmadden/knowledge-mcp) | Agent memory write controls with audit decisions, dry-run review and a frozen synthetic red-team evaluation | mcp, ai-agents, agent-memory, audit-logging, red-teaming, typescript |
-| [local-model-workshop](https://github.com/kvmadden/local-model-workshop) | Compare local models with a flow editor and reproducible synthetic medication extraction evaluations | local-llm, ollama, model-evaluation, clinical-informatics, typescript |
-| [jargon](https://github.com/kvmadden/jargon) | Personalized technical vocabulary learning with spaced repetition and a published AI verifier evaluation | spaced-repetition, learning, generative-ai, model-evaluation, typescript |
-| [counter-intelligence-sim](https://github.com/kvmadden/counter-intelligence-sim) | Offline vaccine conversation practice with branching dialogue and build gates for sources and review stamps | pharmacy, vaccines, clinical-education, branching-dialogue, react |
-| [vax-or-fiction-game](https://github.com/kvmadden/vax-or-fiction-game) | Immunization discussion game with sourced questions, phone voting and a documented difficulty rubric | vaccines, clinical-education, multiplayer, quiz, react |
-| [operator-skills](https://github.com/kvmadden/operator-skills) | Ten Claude Code skills with 117 correction rules and synthetic routing checks for agent-assisted coding | claude-code, agent-skills, developer-tools, ai-agents, testing |
-| [kvmadden](https://github.com/kvmadden/kvmadden) | Healthcare leader and pharmacist designing, building and testing AI and clinical software | healthcare, pharmacy, clinical-informatics, artificial-intelligence, portfolio |
+| [glp1-start-desk](https://github.com/kvmadden/glp1-start-desk) | Clinical program and workflow desk for the first 12 weeks of GLP-1 persistence, built on synthetic patients. FDA label dose rules, payer economics and a randomized pilot design. | https://glp1.kvmadden.com |
+| [stars-desk](https://github.com/kvmadden/stars-desk) | Part D Star Ratings program desk on a synthetic 6,000-member plan: CMS cut-point forecast, adherence outreach prioritization, safety faxes and pharmacy pickup pilot economics. | https://stars.kvmadden.com |
+| [fhir-handoff-desk](https://github.com/kvmadden/fhir-handoff-desk) | Deterministic HL7 v2.5.1, HL7 FHIR R4 Provenance steward gating, and CMS-0057-F Da Vinci CRD, DTR, and PAS prior authorization readiness desk on synthetic patients. | https://kvmadden.github.io/fhir-handoff-desk/ |
+| [pilot-to-scale-desk](https://github.com/kvmadden/pilot-to-scale-desk) | Executive stage-gate workbench for multi-site clinical rollout governance: 3-year P&L variance bridge, dependency-weighted backlog and PMO cutover gates on synthetic data. | https://kvmadden.github.io/pilot-to-scale-desk/ |
+| [clinical-evidence-map](https://github.com/kvmadden/clinical-evidence-map) | Review desk for faxed prior-authorization packets with source-linked findings and explicit handoff for uncertain items. | https://kvmadden.com/projects/clinical-evidence-map/ |
+| [pii-redaction-gate](https://github.com/kvmadden/pii-redaction-gate) | Clinical text redaction with frozen synthetic evaluation, published misses and a fail-closed send gate. | https://kvmadden.com/projects/pii-redaction-gate/ |
+| [knowledge-mcp](https://github.com/kvmadden/knowledge-mcp) | Agent memory write controls with audit decisions, dry-run review and a frozen synthetic red-team evaluation. | https://kvmadden.com/projects/knowledge-mcp/ |
+| [local-model-workshop](https://github.com/kvmadden/local-model-workshop) | Compare local models with a flow editor and reproducible synthetic medication extraction evaluations. | https://kvmadden.com/projects/local-model-workshop/ |
+| [rxtriage](https://github.com/kvmadden/rxtriage) | Ranks who to call when a pharmacist calls out, shows why, and logs each call on fictional data. | https://triage.kvmadden.com/demo/ |
+| [jargon](https://github.com/kvmadden/jargon) | Personalized technical vocabulary learning with spaced repetition and a published AI verifier evaluation. | https://kvmadden.com/projects/jargon/ |
+| [counter-intelligence-sim](https://github.com/kvmadden/counter-intelligence-sim) | Offline vaccine conversation practice with branching dialogue and build gates for sources and review stamps. | https://kvmadden.com/projects/counter-intelligence-sim/ |
+| [vax-or-fiction-game](https://github.com/kvmadden/vax-or-fiction-game) | Immunization discussion game with sourced questions, phone voting and a documented difficulty rubric. | https://kvmadden.com/projects/vax-or-fiction-game/ |
+| [operator-skills](https://github.com/kvmadden/operator-skills) | Ten Claude Code skills with 117 correction rules and synthetic routing checks for agent-assisted coding. |  |
+| [kvmadden](https://github.com/kvmadden/kvmadden) | Healthcare leader and pharmacist who designs and tests AI tools for clinical and pharmacy work. | https://kvmadden.com |
 
-## Proposed pinned order
+## Pinned repository order
 
-1. pii-redaction-gate
-2. knowledge-mcp
-3. local-model-workshop
-4. jargon
-5. counter-intelligence-sim
-6. vax-or-fiction-game
+- **Pin 1:** `glp1-start-desk`
+- **Pin 2:** `stars-desk`
+- **Pin 3:** `fhir-handoff-desk`
+- **Pin 4:** `pilot-to-scale-desk`
+- **Pin 5:** `clinical-evidence-map`
+- **Pin 6:** `pii-redaction-gate`
 
-Lead with measured AI controls and task evaluation, then show clinical learning applications.
-Keep operator-skills linked in the profile. Use the six pins for the projects most relevant to the stated positioning.
+Lead with the four flagship clinical, interoperability, and rollout program desks alongside the two primary clinical and AI safety controls. Keep the remaining public tools, evaluations, and learning apps linked in the profile README and on `kvmadden.com/projects/`.
 
-## Canonical sources
-
-Read each public repository's README on main. Additional result sources:
-
-- [Redaction comparison](https://github.com/kvmadden/pii-redaction-gate/blob/main/eval/comparison.md): original and frozen held-out synthetic sets.
-- [Memory controls evaluation](https://github.com/kvmadden/knowledge-mcp/blob/main/docs/evaluation/README.md): risky-write misses and benign false blocks. Review requires manual resubmission, with no durable approval queue.
-- [Local model results](https://github.com/kvmadden/local-model-workshop/blob/main/docs/RESULTS.md): schema-specific scores and latency limits.
-- [Verifier evaluation](https://github.com/kvmadden/jargon/blob/main/eval/results/2026-10-30-summary.md): accepted-output errors and review limits.
-
-Descriptions and topics are proposals, not clinical validation or outcome claims.
+Descriptions and summaries reflect synthetic evaluation scopes and are not clinical validation or outcome claims.
