@@ -1,20 +1,22 @@
 ### Kevin Madden, PharmD
 
-Pharmacist and healthcare leader who designs AI tools for clinical work and tests where they fail.
+Healthcare leader and pharmacist who designs and tests AI tools for clinical and pharmacy work.
 
 My independent projects focus on practical workflows, measurable results, and clearly stated limitations.
 
 **Selected work**
 
+- [FHIR handoff desk](https://github.com/kvmadden/fhir-handoff-desk): translates HL7 v2.5.1 referrals and medication orders (`REF^I12`, `ORM^O01`) into HL7 FHIR R4 bundles, checks clinical and LOINC recency rules before submission, and assembles HL7 Da Vinci PAS preauthorization bundles across 21 synthetic case-by-plan checks. [Live demo →](https://kvmadden.github.io/fhir-handoff-desk/)
 - [Clinical evidence map](https://kvmadden.com/projects/clinical-evidence-map/): a review desk for faxed prior-authorization packets. In one test with synthetic packets, the routing system handled 73 of 120 calls without a reviewer, with zero silent errors against draft labels.
+- [GLP-1 start desk](https://github.com/kvmadden/glp1-start-desk): a first-12-week GLP-1 therapy desk on synthetic patients with label titration rules, next-best actions, a payer view, and a pilot design.
+- [Part D Stars desk](https://github.com/kvmadden/stars-desk): a Medicare Part D Star Ratings desk on a synthetic plan covering cut-point forecasts, adherence outreach queues, safety faxes, and January formulary risk.
 - [Redaction gate](https://kvmadden.com/projects/pii-redaction-gate/): strips identifiers from clinical text before it reaches a model. On 132 synthetic documents, it sent 120 for review and left 12 of 2,577 identifiers in documents it marked clean.
-- [jargon](https://kvmadden.com/projects/jargon/): a learning app whose AI checker I tested as a pharmacist. At least 9 of 78 accepted explanations contained an error. As a pharmacist, I confirmed five of those errors. [Try it →](https://jargon.kvmadden.com/)
 - [knowledge-mcp](https://kvmadden.com/projects/knowledge-mcp/): agent memory with one screening gate on every write through its MCP tools. None of 324 planted values reached storage in a test of how write tools reach the gate.
-- [Counter Intelligence](https://kvmadden.com/projects/counter-intelligence-sim/): a branching game for practicing vaccine conversations. All 24 clinical claims cite a public-health source.
-- [Vax or Fiction](https://kvmadden.com/projects/vax-or-fiction-game/): a room game for talking through immunizations. All 144 questions show a public source. Clinical review is pending. [Try it →](https://vaxorfiction.com/)
+- [RxTriage](https://github.com/kvmadden/rxtriage): ranks who to call when a pharmacist calls out, shows the rule behind each rank, and logs every call on fictional data.
+- [jargon](https://kvmadden.com/projects/jargon/): a learning app whose AI checker I tested as a pharmacist. At least 9 of 78 accepted explanations contained an error, and I confirmed five of those errors. [Try it →](https://jargon.kvmadden.com/)
 
-**[See every project with its results and limits →](https://kvmadden.com/projects/)**
+**[Selected projects with results and limits →](https://kvmadden.com/projects/)**
 
-All demos use fictional or synthetic data.
+Screens are demos with fictional data.
 
 [Résumé](https://kvmadden.com/resume) · [LinkedIn](https://www.linkedin.com/in/kvmadden/) · [kevin@kvmadden.com](mailto:kevin@kvmadden.com)
